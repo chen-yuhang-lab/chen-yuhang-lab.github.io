@@ -72,7 +72,7 @@
             </select>
         </div>
         <button id="runClusterBtn">执行K-Means聚类</button>
-        <button id="aiAnalysisBtn">AI分析配色和谐度</button>
+        <button id="aiAnalysisBtn">AI判断颜色均值是否和谐</button>
         <h4>AI配色评价输出区：</h4>
         <div id="aiResultBox">等待聚类完成后生成接口请求提示词</div>
     </div>
@@ -268,7 +268,7 @@ document.getElementById("runClusterBtn").addEventListener("click", function () {
         }
     }
     myChart.setOption(option, true);
-    document.getElementById("aiResultBox").innerText = "聚类已完成，可点击AI分析按钮生成接口调用提示词";
+    document.getElementById("aiResultBox").innerText = "聚类已完成，可点击AI判断颜色均值是否和谐的按钮";
 });
 document.getElementById("aiAnalysisBtn").addEventListener("click", async function () {
     if (!finalClusterResult || finalClusterResult.length === 0) {
